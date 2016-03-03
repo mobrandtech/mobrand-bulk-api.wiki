@@ -24,18 +24,18 @@ Example Response:
   "sourceid": "tSDe58XoQwKDzvg7fSPSSA",
   "campaigns": [
     {
-      "icon": "http://is4.mzstatic.com/image/thumb/Purple69/v4/af/6e/8c/af6e8c14-38b4-94f1-ad2d-086a1d41a10f/source/512x512bb.jpg",
-      "name": "DragonVale",
-      "platform": "ios",
-      "category1": "games",
-      "category2": "simulation",
+      "icon": "http://is4.mzstatic.com/image/thumb/Purple69/v4/af/6e/8c/af6e8c14-38b4-94f1-ad2d-086a1d41a10f/source/512x512bb.jpg", //Campaign Icon
+      "name": "DragonVale", //Campaign Name
+      "platform": "ios", //Campaign platform, can be 'ios' or 'android'
+      "category1": "games", //Campaign first order category, can be 'apps' or 'games'
+      "category2": "simulation", //Campaign category as from appstore
       "list": [
         {
-          "id": "HDAAKxoNb11jZ3IJYXM",
-          "countries": [
+          "id": "HDAAKxoNb11jZ3IJYXM",   //Our internal campaign id
+          "countries": [  //countries list
             "gb"
           ],
-          "payout": 0.73,
+          "payout": 0.73, //payout in USD, double
           "offerLink": "http://t.mobrand.net/tracking/aff/h_rZwbUlTTC1RGeVHTzXQg/tSDe58XoQwKDzvg7fSPSSA/HDAAKxoNb11jZ3IJYXM"
         },
         {
