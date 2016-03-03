@@ -2,27 +2,23 @@
 
 This document describes how to make an API call.
 
-You will need:
-
+You will need:  
 * Your publisher ID
 * Your source/appd ID
 * A valid JWT issued by Mobrand
 
 ## Endpoint
 
-### Method 1
-
+### Method 1  
 https://api.mobrand.net/{publisherId}/bulk/offers/{sourceid/appid}?jwt={validJWT}
 
-### Method 2
-
+### Method 2  
 https://api.mobrand.net/{publisherId}/bulk/offers/{sourceid/appid}
 
 Http Headers:  
 **Authorization**: Bearer {JWT}
 
-Example Response:
-
+Example Response:  
 ```
 {
     "sourceid": "AsOurceId",
