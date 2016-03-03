@@ -18,7 +18,7 @@ https://api.mobrand.net/{publisherId}/bulk/offers/{sourceid/appid}?jwt={validJWT
 
 https://api.mobrand.net/{publisherId}/bulk/offers/{sourceid/appid}
 
-Http Headers:
+Http Headers:  
 **Authorization**: Bearer {JWT}
 
 Example Response:
