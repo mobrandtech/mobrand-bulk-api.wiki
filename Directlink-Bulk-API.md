@@ -3,8 +3,8 @@
 This document describes how to make an API call.
 
 You will need:  
-* Your publisher ID
 * Your source/app ID (check on your My Sources/Apps dashboards)
+* Your publisher ID
 * A valid JWT issued by Mobrand
 
 ## Endpoint
