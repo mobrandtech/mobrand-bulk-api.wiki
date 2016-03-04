@@ -1,6 +1,6 @@
 Welcome to the mobrand-bulk-api wiki!
 
 
-[Direct links Bulk API](/Direct-Bulk-API)
+[Direct links Bulk API](Direct-Bulk-API)
 
 Smart links Bulk API
