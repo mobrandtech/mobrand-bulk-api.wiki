@@ -21,82 +21,42 @@ Http Headers:
 Example Response:  
 ```
 {
-  "sourceid": "tSDe58XoQwKDzvg7fSPSSA",
-  "campaigns": [
-    {
-      "icon": "http://is4.mzstatic.com/image/thumb/Purple69/v4/af/6e/8c/af6e8c14-38b4-94f1-ad2d-086a1d41a10f/source/512x512bb.jpg", //Campaign Icon
-      "name": "DragonVale", //Campaign Name
-      "platform": "ios", //Campaign platform, can be 'ios' or 'android'
-      "category1": "games", //Campaign first order category, can be 'apps' or 'games'
-      "category2": "simulation", //Campaign category as from appstore
-      "list": [
-        {
-          "id": "HDAAKxoNb11jZ3IJYXM",   //Our internal campaign id
-          "countries": [  //countries list
-            "gb"
-          ],
-          "payout": 0.73, //payout in USD, double
-          "offerLink": "http://t.mobrand.net/tracking/aff/h_rZwbUlTTC1RGeVHTzXQg/tSDe58XoQwKDzvg7fSPSSA/HDAAKxoNb11jZ3IJYXM"
-        },
-        {
-          "id": "GCoQNBYWPBoxbnIDYHBdY3E",
-          "countries": [
-            "us"
-          ],
-          "payout": 1.68,
-          "offerLink": "http://t.mobrand.net/tracking/aff/h_rZwbUlTTC1RGeVHTzXQg/tSDe58XoQwKDzvg7fSPSSA/GCoQNBYWPBoxbnIDYHBdY3E"
-        },
-        {
-          "id": "GCoQNBYWPBoxbnABYnVXYn0",
-          "countries": [
-            "gb"
-          ],
-          "payout": 0.63,
-          "offerLink": "http://t.mobrand.net/tracking/aff/h_rZwbUlTTC1RGeVHTzXQg/tSDe58XoQwKDzvg7fSPSSA/GCoQNBYWPBoxbnABYnVXYn0"
-        },
-        {
-          "id": "HDAAKxoNb11jZ3IIZXE",
-          "countries": [
-            "ca"
-          ],
-          "payout": 0.77,
-          "offerLink": "http://t.mobrand.net/tracking/aff/h_rZwbUlTTC1RGeVHTzXQg/tSDe58XoQwKDzvg7fSPSSA/HDAAKxoNb11jZ3IIZXE"
-        },
-        {
-          "id": "GCoQNBYWPBoxbnABa3NQY30",
-          "countries": [
-            "gb",
-            "au",
-            "ca",
-            "nz"
-          ],
-          "payout": 0.69,
-          "offerLink": "http://t.mobrand.net/tracking/aff/h_rZwbUlTTC1RGeVHTzXQg/tSDe58XoQwKDzvg7fSPSSA/GCoQNBYWPBoxbnABa3NQY30"
-        },
-        {
-          "id": "HDAAKxoNb11jZ3IIZnQ",
-          "countries": [
-            "us"
-          ],
-          "payout": 1.04,
-          "offerLink": "http://t.mobrand.net/tracking/aff/h_rZwbUlTTC1RGeVHTzXQg/tSDe58XoQwKDzvg7fSPSSA/HDAAKxoNb11jZ3IIZnQ"
-        },
-        {
-          "id": "HDAAKxoNb11jZ3IIZHQ",
-          "countries": [
-            "au"
-          ],
-          "payout": 0.93,
-          "offerLink": "http://t.mobrand.net/tracking/aff/h_rZwbUlTTC1RGeVHTzXQg/tSDe58XoQwKDzvg7fSPSSA/HDAAKxoNb11jZ3IIZHQ"
-        }
-      ],
-      "bundleId": "440045374"
-    }]
+	"sourceid": "tSDe58XoQwKDzvg7fSPSSA",
+	"campaigns": [{
+		"name": "DragonVale",
+		"bundleId": "440045374",
+		"payoutRange": {
+			"min": 0.71,
+			"max": 1.68
+		},
+		"category1": "Games",
+		"category2": "Simulation",
+		"appLink": "http://t.mobrand.net/tracking/smartaff/h_rZwbUlTTC1RGeVHTzXQg/tSDe58XoQwKDzvg7fSPSSA/XGtCakNXZltg",
+		"appstoreLink": "https://itunes.apple.com/app/id440045374",
+		"platform": "ios",
+		"icon": "http://is4.mzstatic.com/image/thumb/Purple69/v4/af/6e/8c/af6e8c14-38b4-94f1-ad2d-086a1d41a10f/source/512x512bb.jpg",
+		"notes": "USER FLOW: \n1) User clicks on creative and is forwarded to Apple / Google Play Store \n2) User downloads the App on the phone \n3) User opens the App after download",
+		"countries": ["jp", "gb", "us"],
+		"payoutRanges": {
+			"jp": {
+				"min": 1.15,
+				"max": 1.55
+			},
+			"gb": {
+				"min": 0.71,
+				"max": 0.71
+			},
+			"us": {
+				"min": 1.68,
+				"max": 1.68
+			}
+		}
+	}]
 }
 ```
 
 
-# Offerlink Details
+# Applink Details
 
 To get postback details and get better tracking you need to add the following arguments
 
@@ -112,6 +72,6 @@ Arguments available:
 
 **advid** android advertising id for better tracking
 
-### Offerlink example:
+### Applink example:
 
 <div>http://t.mobrand.net/tracking/smartaff/h_rZwbUlTTC1RGeVHTzXQg/_LNeaW6gQYKnKJso90PbJA/GCoQNBYWPBoxbnABa3VUZHA?<strong>aff_sub</strong>=947017de-e150-11e5-b86d-9a79f06e9478&<strong>source</strong>=thebestsource&<strong>idfa</strong>=AEBE52E7-03EE-455A-B3C4-E57283966239&<strong>android_id</strong>=android_id_hash&<strong>advid</strong>=96bd03b6-defc-4203-83d3-dc1c730801f7</div>
