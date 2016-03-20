@@ -1,4 +1,4 @@
-# Direct Offer links Bulk API
+# Smartlinks Bulk API
 
 This document describes how to make an API call.
 
@@ -10,10 +10,10 @@ You will need:
 ## Endpoint
 
 ### Method 1  
-https://api.mobrand.net/{publisherId}/bulk/offers/{sourceid/appid}?jwt={validJWT}
+https://api.mobrand.net/{publisherId}/bulk/smartoffers/{sourceid/appid}?jwt={validJWT}
 
 ### Method 2  
-https://api.mobrand.net/{publisherId}/bulk/offers/{sourceid/appid}
+https://api.mobrand.net/{publisherId}/bulk/smartoffers/{sourceid/appid}
 
 Http Headers:  
 **Authorization**: Bearer {JWT}
