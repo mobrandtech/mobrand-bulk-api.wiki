@@ -23,7 +23,7 @@ Example Response:
 {
 	"sourceid": "tSDe58XoQwKDzvg7fSPSSA",
 	"campaigns": [
-            {
+        {
 		"name": "DragonVale",
 		"bundleId": "440045374",
 		"payoutRange": {
