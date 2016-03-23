@@ -1,4 +1,4 @@
-# App Links Bulk API
+# App Link Bulk API
 
 This document describes how to make an API call.
 
