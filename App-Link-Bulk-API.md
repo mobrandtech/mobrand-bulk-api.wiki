@@ -1,4 +1,4 @@
-# Smartlinks Bulk API
+# App Links Bulk API
 
 This document describes how to make an API call.
 
@@ -56,7 +56,7 @@ Example Response:
 ```
 
 
-# Applink Details
+# App Link Details
 
 To get postback details and get better tracking you need to add the following arguments
 
@@ -72,6 +72,6 @@ Arguments available:
 
 **advid** android advertising id for better tracking
 
-### Applink example:
+### App Link example:
 
 <div>http://t.mobrand.net/tracking/smartaff/h_rZwbUlTTC1RGeVHTzXQg/_LNeaW6gQYKnKJso90PbJA/GCoQNBYWPBoxbnABa3VUZHA?<strong>aff_sub</strong>=947017de-e150-11e5-b86d-9a79f06e9478&<strong>source</strong>=thebestsource&<strong>idfa</strong>=AEBE52E7-03EE-455A-B3C4-E57283966239&<strong>android_id</strong>=android_id_hash&<strong>advid</strong>=96bd03b6-defc-4203-83d3-dc1c730801f7</div>
