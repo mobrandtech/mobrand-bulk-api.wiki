@@ -87,7 +87,15 @@ Example Response:
             "au"
           ],
           "payout": 0.93,
-          "offerLink": "http://t.mobrand.net/tracking/aff/h_rZwbUlTTC1RGeVHTzXQg/tSDe58XoQwKDzvg7fSPSSA/HDAAKxoNb11jZ3IIZHQ"
+          "offerLink": "http://t.mobrand.net/tracking/aff/h_rZwbUlTTC1RGeVHTzXQg/tSDe58XoQwKDzvg7fSPSSA/HDAAKxoNb11jZ3IIZHQ",
+          "caps": [
+            {
+              type: "Installs",
+              title: "Daily Cap",
+              amount: 1990
+            },
+          "notes": "Notes from network. Can be everything from Conversion Flow to Retention rates"
+          ]
         }
       ],
       "bundleId": "440045374"
