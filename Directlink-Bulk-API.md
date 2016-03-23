@@ -31,28 +31,6 @@ Example Response:
       "category2": "strategy",
       "list": [
         {
-          "id": "CSkTIAJYYF1nZ3IA",
-          "countries": [
-            "kr"
-          ],
-          "payout": 3.2,
-          "incent": false,
-          "offerLink": "http://t.mobrand.net/tracking/aff/h_rZwbUlTTC1RGeVHTzXQg/tSDe58XoQwKDzvg7fSPSSA/CSkTIAJYYF1nZ3IA",
-          "caps": [],
-          "notes": null
-        },
-        {
-          "id": "GCoQNBYWPBoxbnACZHRQZnk",
-          "countries": [
-            "kr"
-          ],
-          "payout": 2.24,
-          "incent": false,
-          "offerLink": "http://t.mobrand.net/tracking/aff/h_rZwbUlTTC1RGeVHTzXQg/tSDe58XoQwKDzvg7fSPSSA/GCoQNBYWPBoxbnACZHRQZnk",
-          "caps": [],
-          "notes": null
-        },
-        {
           "id": "BTYcMxoNN1ZhYiUDZ3NdZ3gyH2kzVg",
           "countries": [
             "kr"
@@ -68,17 +46,6 @@ Example Response:
             }
           ],
           "notes": "USER FLOW: \r\n1) User clicks on creative and is forwarded to Apple / Google Play Store \r\n2) User downloads the App on the phone \r\n3) User opens the App after download"
-        },
-        {
-          "id": "HDAAKxoNb15kZHIEZHU",
-          "countries": [
-            "kr"
-          ],
-          "payout": 1.81,
-          "incent": false,
-          "offerLink": "http://t.mobrand.net/tracking/aff/h_rZwbUlTTC1RGeVHTzXQg/tSDe58XoQwKDzvg7fSPSSA/HDAAKxoNb15kZHIEZHU",
-          "caps": [],
-          "notes": null
         },
         {
           "id": "ETAHOwcSPFZlZHMAan9cYw",
