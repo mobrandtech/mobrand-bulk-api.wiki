@@ -24,81 +24,81 @@ Example Response:
   "sourceid": "tSDe58XoQwKDzvg7fSPSSA",
   "campaigns": [
     {
-      "icon": "http://is4.mzstatic.com/image/thumb/Purple69/v4/af/6e/8c/af6e8c14-38b4-94f1-ad2d-086a1d41a10f/source/512x512bb.jpg", //Campaign Icon
-      "name": "DragonVale", //Campaign Name
-      "platform": "ios", //Campaign platform, can be 'ios' or 'android'
-      "category1": "games", //Campaign first order category, can be 'apps' or 'games'
-      "category2": "simulation", //Campaign category as from appstore
+      "icon": "http://lh3.googleusercontent.com/-MNNMA7VPCuQAL9EEXMISd87GhMO2hJ7dV6K0j6LCE8jGhtnRQ8VdZlITTdziQvWMLw=w300",
+      "name": "DomiNations",
+      "platform": "android",
+      "category1": "games",
+      "category2": "strategy",
       "list": [
         {
-          "id": "HDAAKxoNb11jZ3IJYXM",   //Our internal campaign id
-          "countries": [  //countries list
-            "gb"
+          "id": "CSkTIAJYYF1nZ3IA",
+          "countries": [
+            "kr"
           ],
-          "payout": 0.73, //payout in USD, double
-          "offerLink": "http://t.mobrand.net/tracking/aff/h_rZwbUlTTC1RGeVHTzXQg/tSDe58XoQwKDzvg7fSPSSA/HDAAKxoNb11jZ3IJYXM"
+          "payout": 3.2,
+          "incent": false,
+          "offerLink": "http://t.mobrand.net/tracking/aff/h_rZwbUlTTC1RGeVHTzXQg/tSDe58XoQwKDzvg7fSPSSA/CSkTIAJYYF1nZ3IA",
+          "caps": [],
+          "notes": null
         },
         {
-          "id": "GCoQNBYWPBoxbnIDYHBdY3E",
+          "id": "GCoQNBYWPBoxbnACZHRQZnk",
           "countries": [
-            "us"
+            "kr"
           ],
-          "payout": 1.68,
-          "offerLink": "http://t.mobrand.net/tracking/aff/h_rZwbUlTTC1RGeVHTzXQg/tSDe58XoQwKDzvg7fSPSSA/GCoQNBYWPBoxbnIDYHBdY3E"
+          "payout": 2.24,
+          "incent": false,
+          "offerLink": "http://t.mobrand.net/tracking/aff/h_rZwbUlTTC1RGeVHTzXQg/tSDe58XoQwKDzvg7fSPSSA/GCoQNBYWPBoxbnACZHRQZnk",
+          "caps": [],
+          "notes": null
         },
         {
-          "id": "GCoQNBYWPBoxbnABYnVXYn0",
+          "id": "BTYcMxoNN1ZhYiUDZ3NdZ3gyH2kzVg",
           "countries": [
-            "gb"
+            "kr"
           ],
-          "payout": 0.63,
-          "offerLink": "http://t.mobrand.net/tracking/aff/h_rZwbUlTTC1RGeVHTzXQg/tSDe58XoQwKDzvg7fSPSSA/GCoQNBYWPBoxbnABYnVXYn0"
-        },
-        {
-          "id": "HDAAKxoNb11jZ3IIZXE",
-          "countries": [
-            "ca"
-          ],
-          "payout": 0.77,
-          "offerLink": "http://t.mobrand.net/tracking/aff/h_rZwbUlTTC1RGeVHTzXQg/tSDe58XoQwKDzvg7fSPSSA/HDAAKxoNb11jZ3IIZXE"
-        },
-        {
-          "id": "GCoQNBYWPBoxbnABa3NQY30",
-          "countries": [
-            "gb",
-            "au",
-            "ca",
-            "nz"
-          ],
-          "payout": 0.69,
-          "offerLink": "http://t.mobrand.net/tracking/aff/h_rZwbUlTTC1RGeVHTzXQg/tSDe58XoQwKDzvg7fSPSSA/GCoQNBYWPBoxbnABa3NQY30"
-        },
-        {
-          "id": "HDAAKxoNb11jZ3IIZnQ",
-          "countries": [
-            "us"
-          ],
-          "payout": 1.04,
-          "offerLink": "http://t.mobrand.net/tracking/aff/h_rZwbUlTTC1RGeVHTzXQg/tSDe58XoQwKDzvg7fSPSSA/HDAAKxoNb11jZ3IIZnQ"
-        },
-        {
-          "id": "HDAAKxoNb11jZ3IIZHQ",
-          "countries": [
-            "au"
-          ],
-          "payout": 0.93,
-          "offerLink": "http://t.mobrand.net/tracking/aff/h_rZwbUlTTC1RGeVHTzXQg/tSDe58XoQwKDzvg7fSPSSA/HDAAKxoNb11jZ3IIZHQ",
+          "payout": 2.5,
+          "incent": false,
+          "offerLink": "http://t.mobrand.net/tracking/aff/h_rZwbUlTTC1RGeVHTzXQg/tSDe58XoQwKDzvg7fSPSSA/BTYcMxoNN1ZhYiUDZ3NdZ3gyH2kzVg",
           "caps": [
             {
-              type: "Installs",
-              title: "Daily Cap",
-              amount: 1990
-            },
-          "notes": "Notes from network. Can be everything from Conversion Flow to Retention rates"
-          ]
+              "type": "Installs",
+              "title": "Daily Cap",
+              "amount": 1996
+            }
+          ],
+          "notes": "USER FLOW: \r\n1) User clicks on creative and is forwarded to Apple / Google Play Store \r\n2) User downloads the App on the phone \r\n3) User opens the App after download"
+        },
+        {
+          "id": "HDAAKxoNb15kZHIEZHU",
+          "countries": [
+            "kr"
+          ],
+          "payout": 1.81,
+          "incent": false,
+          "offerLink": "http://t.mobrand.net/tracking/aff/h_rZwbUlTTC1RGeVHTzXQg/tSDe58XoQwKDzvg7fSPSSA/HDAAKxoNb15kZHIEZHU",
+          "caps": [],
+          "notes": null
+        },
+        {
+          "id": "ETAHOwcSPFZlZHMAan9cYw",
+          "countries": [
+            "hk"
+          ],
+          "payout": 3.38,
+          "incent": false,
+          "offerLink": "http://t.mobrand.net/tracking/aff/h_rZwbUlTTC1RGeVHTzXQg/tSDe58XoQwKDzvg7fSPSSA/ETAHOwcSPFZlZHMAan9cYw",
+          "caps": [
+            {
+              "type": "Installs",
+              "title": "Daily Cap",
+              "amount": 50
+            }
+          ],
+          "notes": null
         }
       ],
-      "bundleId": "440045374"
+      "bundleId": "com.nexonm.dominations.adk"
     }]
 }
 ```
