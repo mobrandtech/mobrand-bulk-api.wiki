@@ -74,7 +74,7 @@ Example Response:
 
 ## Incent offers
 
-https://api.mobrand.net/{publisherId}/bulk/smartoffers/{sourceid/appid}?incent=true/false
+https://api.mobrand.net/{publisherId}/bulk/offers/{sourceid/appid}?incent=true/false
 
 To show only incent offers, the argument should be incent=true.  
 To not show incent offers, the argument should be incent=false.  
