@@ -55,6 +55,16 @@ Example Response:
 }
 ```
 
+# Filters
+
+## Incent
+
+https://api.mobrand.net/{publisherId}/bulk/smartoffers/{sourceid/appid}?incent=true/false
+
+To show only incent offers, the argument should be incent=true.
+To not show incent offers, the argument should be incent=false.
+
+To show all the offers (no filter), just omit the argument.
 
 # App Link Details
 
