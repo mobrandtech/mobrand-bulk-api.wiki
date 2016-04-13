@@ -57,7 +57,7 @@ Example Response:
 
 # Filters
 
-## Incent
+## Incent offers
 
 https://api.mobrand.net/{publisherId}/bulk/smartoffers/{sourceid/appid}?incent=true/false
 
